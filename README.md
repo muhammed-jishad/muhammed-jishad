@@ -87,7 +87,7 @@ I care about clean architecture, maintainable code, and reliable delivery. I am 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammed-jishad&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true" alt="Contribution Graph" width="100%" />
+<img src="https://ghchart.rshah.org/1f6feb/muhammed-jishad" alt="Contribution Graph" width="100%" />
 
 </div>
 
@@ -110,7 +110,7 @@ I care about clean architecture, maintainable code, and reliable delivery. I am 
 <a href="mailto:jishadhamd@gmail.com">
   <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" />
 </a>
-<a href="https://www.linkedin.com/in/muhammed-jishad">
+<a href="https://www.linkedin.com/in/muhammed-jishad/">
   <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
 </a>
 <a href="https://muhammed-jishad.vercel.app/">
