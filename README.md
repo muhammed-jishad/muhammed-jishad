@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=180&section=header&text=Muhammed%20Jishad&fontSize=44&fontColor=E6EDF3&fontAlignY=38&desc=Software%20Developer%20%7C%20Flutter%20App%20Development&descSize=16&descAlignY=58&descColor=8B949E" width="100%" alt="Header" />
@@ -125,4 +124,3 @@ I am passionate about programming, mobile app development, technology, and the e
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
-```
