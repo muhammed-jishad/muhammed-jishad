@@ -10,11 +10,6 @@
 </a>
 
 <br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=muhammed-jishad&label=Profile+Views&color=1f6feb&style=flat-square&labelColor=0d1117)
-![Followers](https://img.shields.io/github/followers/muhammed-jishad?label=Followers&style=flat-square&color=1f6feb&labelColor=0d1117)
-![Stars](https://img.shields.io/github/stars/muhammed-jishad?label=Stars&style=flat-square&color=1f6feb&labelColor=0d1117)
-
 </div>
 
 ---
