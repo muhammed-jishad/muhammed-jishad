@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=180&section=header&text=Muhammed%20Jishad&fontSize=44&fontColor=E6EDF3&fontAlignY=38&desc=Software%20Engineer%20%7C%20Flutter%20%26%20Core%20PHP%20Development&descSize=16&descAlignY=58&descColor=8B949E" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=160&section=header&text=Muhammed%20Jishad&fontSize=44&fontColor=E6EDF3&fontAlignY=45" width="100%" alt="Muhammed Jishad" />
+ 
+<p><sub>Software Engineer &nbsp;|&nbsp; Flutter and Core PHP Development</sub></p>
+
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer;Flutter+App+Developer;Core+PHP+Backend+Developer;Deploying+and+Managing+Apps+on+AWS;Clean+Code.+Scalable+Architecture." alt="Typing SVG" />
